@@ -1,0 +1,87 @@
+<html>
+<head>
+  <style>
+  P { 
+    border:2px solid green;
+  }
+  
+  </style>
+</head>
+</body>
+
+<style>
+P {
+  color:red;
+  font-family: verdana;
+  font-size: 50px;
+}
+
+P{
+  text-align:center;
+  </style>
+  <p>Grade 12 Alvis- Honorable Classrooms Officers.<p>
+    
+    <style>
+    
+    P {
+      text-align:left;
+    }
+    </style>
+ 
+    1.President:Liza Belleta <br>
+    2.Vice- President:Christian Jay Wenceslao<br>
+    3.Secretary:Zian Medida, <br> Aila Mae Gonza <br>
+    4.Treasurer:Charlyn Endrina, <br> Jovan Fuentes <br>
+    5.Auditor:Dyana Medrano <br>
+    6.P.I.O:Gersome Luke T. Canania <br>
+    7.Project Manager:Ave Cayude, <br> Hannah Sesaldo <br>
+    8.Sgt. at Arms:Elmo Salazar, <br> Nash Sala <br>
+    
+ <body>
+<script>
+// List of pages to loop
+const pages = ["rules.html", "classofficers.html", "weeklyreminders.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 1000; // 1000ms = 1 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>  
+    
+    <head>
+      <style>
+      
+      body{
+        /* 1. The Link */
+        background-image: url(ii.jpg);
+        
+        /*2. The fix - Keeps image still while you scroll*/
+        background-attachment:fixed;
+        
+        /* 3. The Fit */
+        background-siz3: cover;
+        background-repeat:no-repeat;
+        
+        /* 4.Cleaning - Removes white gaps at the edges */
+        margin:20;
+        padding:20;
+      }
+      '</style>
+    </head>
+    
+    
+    <a href=rules.html>RULES</A>::
+    <a href=classofficers.html>OFFICERS</A>::
+    <a href=weeklyreminders.html>REMINDERS</A>::
+    
+    
+  </body>
+    </html>

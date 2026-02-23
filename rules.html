@@ -1,0 +1,93 @@
+<html>
+<head>
+  <style>
+  P { 
+    border:2px solid green;
+  }
+  
+  </style>
+</head>
+</body>
+
+<style>
+P {
+  color:red;
+  font-family: verdana;
+  font-size: 50px;
+}
+
+P{
+  text-align:center;
+  </style>
+  <p>Classroom Rules and Regulations<p>
+    
+    <style>
+    
+    P {
+      text-align:left;
+    }
+    </style>
+    Here are 10 common classroom rules and regulations:
+
+1. Be on time.<br>
+2. Respect others.<br>
+3. Raise your hand.<br>
+4. No phones.<br>
+5. No disruptions.<br> 
+6. Complete assignments.<br>
+7. Stay seated.<br>
+8. No cheating.<br> 
+9. Keep the classroom clean.<br>
+10. Follow directions.<br>
+
+
+ 
+  
+    
+    <head>
+      <style>
+      
+      body{
+        /* 1. The Link */
+        background-image: url(ii.jpg);
+        
+        /*2. The fix - Keeps image still while you scroll*/
+        background-attachment:fixed;
+        
+        /* 3. The Fit */
+        background-siz3: cover;
+        background-repeat:no-repeat;
+        
+        /* 4.Cleaning - Removes white gaps at the edges */
+        margin:20;
+        padding:20;
+      }
+      '</style>
+    </head>
+    
+    
+    <a href=rules.html>RULES</A>::
+    <a href=classofficers.html>OFFICERS</A>::
+    <a href=weeklyreminders.html>REMINDERS</A>::
+    
+ <body>
+<script>
+// List of pages to loop
+const pages = ["rules.html", "classofficers.html", "weeklyreminders.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 1000; // 1000ms = 1 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>   
+    
+  </body>
+    </html>

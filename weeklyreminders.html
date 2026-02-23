@@ -1,0 +1,82 @@
+<html>
+<head>
+  <style>
+  P { 
+    border:2px solid green;
+  }
+  
+  </style>
+</head>
+<body>
+
+<style>
+P {
+  color:red;
+  font-family: verdana;
+  font-size: 50px;
+}
+
+P{
+  text-align:center;
+  </style>
+  <p>Grade 12 Alvis Helpful Reminder<p>
+    
+    <style>
+    
+    P {
+      text-align:left;
+    }
+    </style>
+    1.Be panctual.<br>
+    2.Be respectful.<br>
+    3.Be honest.<br>
+    
+ <body>
+<script>
+// List of pages to loop
+const pages = ["rules.html", "classofficers.html", "weeklyreminders.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 1000; // 1000ms = 1 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>  
+    
+    <head>
+      <style>
+      
+      body{
+        /* 1. The Link */
+        background-image: url(ii.jpg);
+        
+        /*2. The fix - Keeps image still while you scroll*/
+        background-attachment:fixed;
+        
+        /* 3. The Fit */
+        background-size: cover;
+        background-position: center;
+        background-repeat:no-repeat;
+        
+        /* 4.Cleaning - Removes white gaps at the edges */
+        margin:20;
+        padding:20;
+      }
+      </style>
+    </head>
+    
+    
+    <a href=rules.html>RULES</A>::
+    <a href=classofficers.html>OFFICERS</A>::
+    <a href=weeklyreminders.html>REMINDERS</A>::
+  </body>
+    </html>
+    
+    
